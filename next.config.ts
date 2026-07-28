@@ -22,6 +22,12 @@ interface ToolRoute {
 const tools: ToolRoute[] = [
   { slug: 'hello', rewriteTarget: 'https://sypher-tool-hello.vercel.app' },
   { slug: 'pegasus', rewriteTarget: 'https://sypher-tool-pegasus.vercel.app' },
+  // Temporary host for the Myhealthcare client site (own domain later).
+  // Rewrite only — deliberately NOT in lib/tools-registry.ts, so it does not
+  // surface on the sypher.in homepage grid, sitemap or pricing as a Sypher tool.
+  // The target must match this repo's Vercel production URL (name the Vercel
+  // project `sypher-tool-myhealthcare`, or update this line to the real URL).
+  { slug: 'myhealthcare', rewriteTarget: 'https://sypher-tool-myhealthcare.vercel.app' },
 ];
 
 const config: NextConfig = {
