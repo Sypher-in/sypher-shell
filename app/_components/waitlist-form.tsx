@@ -8,7 +8,7 @@ interface Props {
   source?: string; // logged on the row so we know which page captured the signup
 }
 
-export function WaitlistForm({ source = "homepage_closing_cta" }: Props) {
+export function WaitlistForm({ source = "homepage" }: Props) {
   const [state, setState] = useState<State>("idle");
   const [errorMessage, setErrorMessage] = useState<string>("");
 
@@ -50,12 +50,12 @@ export function WaitlistForm({ source = "homepage_closing_cta" }: Props) {
   if (state === "success") {
     return (
       <div
-        className="mt-10 max-w-[440px] mx-auto rounded-md border border-hairline bg-card p-5 text-center"
+        className="mt-5 max-w-[440px] rounded-md border border-hairline bg-card px-4 py-3"
         role="status"
         aria-live="polite"
       >
         <p className="text-[15px] text-ink">
-          Got it. <span className="t-display-italic text-saffron">We&rsquo;ll email when Tool 01 ships.</span>
+          Thanks, you&rsquo;re on the list.
         </p>
       </div>
     );
@@ -64,7 +64,7 @@ export function WaitlistForm({ source = "homepage_closing_cta" }: Props) {
   return (
     <form
       onSubmit={onSubmit}
-      className="mt-10 max-w-[440px] mx-auto flex flex-col sm:flex-row gap-2"
+      className="mt-5 max-w-[440px] flex flex-col sm:flex-row gap-2"
       aria-label="Waitlist signup"
       noValidate
     >
@@ -101,12 +101,7 @@ export function WaitlistForm({ source = "homepage_closing_cta" }: Props) {
         {state === "submitting" ? (
           "Sending…"
         ) : (
-          <>
-            Notify me
-            <span className="arrow" aria-hidden>
-              →
-            </span>
-          </>
+"Notify me"
         )}
       </button>
 
