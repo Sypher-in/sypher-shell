@@ -5,7 +5,8 @@ export function SiteHeader() {
   return (
     <header className="border-b border-hairline">
       <div className="section-wrap flex items-center justify-between py-4">
-        <Link href="/" className="text-[15px] font-semibold text-ink">
+        <Link href="/" className="flex items-center gap-2 text-[15px] font-semibold text-ink">
+          <span className="inline-block size-2 rounded-full bg-saffron" aria-hidden />
           Sypher
         </Link>
 

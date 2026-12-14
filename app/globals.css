@@ -220,3 +220,11 @@ body {
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
+
+/* Homepage tool cards: nudge the arrow on hover */
+.tool-card .arrow {
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.tool-card:hover .arrow {
+  transform: translate(2px, -1px);
+}
