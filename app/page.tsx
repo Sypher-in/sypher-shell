@@ -29,11 +29,10 @@ const items: Item[] = [
   {
     name: "Merge Up",
     kind: "Android game",
-    about: "A number-merging puzzle game. It only asks for a username and keeps your score, nothing else.",
+    about: "A 2048 puzzle where you drop the number tiles. Free, with ads, and it plays offline.",
     icon: "/icons/merge-up.png",
-    href: "https://play.google.com/store/apps/details?id=com.merge.mergeup",
-    linkLabel: "Get it on Play Store",
-    external: true,
+    href: "/merge-up",
+    linkLabel: "See the game",
   },
   {
     name: "Pegasus Clipper",
