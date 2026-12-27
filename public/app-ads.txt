@@ -36,3 +36,6 @@ xandr.com, 13799, RESELLER
 xandr.com, 14082, RESELLER
 yieldmo.com, 3591550211052216798, RESELLER, 6a92c77cfc3d2258
 zmaticoo.com, 5135655, RESELLER
+vungle.com, 6b315bc274d57cdbf81ea5b3, DIRECT, c107d686becd2d77
+liftoff.ai, 6b315bc274d57cdbf81ea5b3, DIRECT, c107d686becd2d77
+unity.com, 172942140, DIRECT, 96cabb5fbdde37a7
