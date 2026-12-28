@@ -68,6 +68,22 @@ const config: NextConfig = {
 
   async redirects() {
     return [
+      // "Beat my score" links may arrive as /merge-up?score=3100&tile=128.
+      {
+        source: '/merge-up',
+        has: [
+          { type: 'query', key: 'score', value: '(?<score>\\d{1,9})' },
+          { type: 'query', key: 'tile', value: '(?<tile>\\d{1,10})' },
+        ],
+        destination: '/merge-up/beat/:score-:tile',
+        permanent: false,
+      },
+      {
+        source: '/merge-up',
+        has: [{ type: 'query', key: 'score', value: '(?<score>\\d{1,9})' }],
+        destination: '/merge-up/beat/:score',
+        permanent: false,
+      },
       {
         source: '/:path*',
         has: [{ type: 'host', value: 'www.sypher.in' }],
