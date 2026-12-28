@@ -8,6 +8,8 @@ export const URL = "https://sypher.in/merge-up";
 const PLAY_URL = `${PLAY_LISTING}&referrer=utm_source%3Dsypher.in%26utm_medium%3Dweb`;
 // Installs that come from a shared score are counted apart from the rest.
 const CHALLENGE_PLAY_URL = `${PLAY_LISTING}&referrer=utm_source%3Dshare%26utm_medium%3Dweb`;
+// The same game in a browser, hosted on itch.io. No ads there; progress stays in that browser.
+const BROWSER_URL = "https://lazycocoon.itch.io/merge-up";
 const POLICY = "/mergeup-privacy-policy.html";
 export const ABOUT =
   "Drop number tiles, merge equal ones and climb to 2048 and beyond. Merge Up is a free number puzzle for Android that plays offline.";
@@ -54,6 +56,10 @@ const questions = [
     a: "Yes. The game shows ads: a small banner, and now and then a full-screen ad when a run or level ends. Ads that pay a reward only play when you choose them.",
   },
   {
+    q: "Can I try it without installing?",
+    a: "Yes. The same game runs in a browser, on a computer or a phone. That version has no ads, and it keeps your progress in that browser only.",
+  },
+  {
     q: "Does it work offline?",
     a: "Yes. You can play both modes without a connection. Ads and the leaderboard need one.",
   },
@@ -66,6 +72,14 @@ const questions = [
     a: "No. Take as long as you like over every drop.",
   },
 ];
+
+function BrowserButton() {
+  return (
+    <a href={BROWSER_URL} target="_blank" rel="noopener" className="btn btn-secondary px-6 py-3 text-[15px]">
+      Play in your browser
+    </a>
+  );
+}
 
 function PlayButton({ href }: { href: string }) {
   return (
@@ -140,6 +154,7 @@ export function GamePage({ challenge }: { challenge?: Challenge }) {
             )}
             <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3">
               <PlayButton href={playUrl} />
+              <BrowserButton />
               <span className="text-[14px] text-ink-faint">Free, with ads. Plays offline.</span>
             </div>
           </div>
@@ -209,6 +224,7 @@ export function GamePage({ challenge }: { challenge?: Challenge }) {
               </dl>
               <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-3">
                 <PlayButton href={playUrl} />
+                <BrowserButton />
                 <a
                   href={POLICY}
                   className="text-[14px] text-ink-muted underline decoration-hairline underline-offset-4 transition-colors hover:decoration-ink"
