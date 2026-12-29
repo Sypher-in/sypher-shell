@@ -59,7 +59,7 @@ const sections = [
     heading: "Tools inherit this policy",
     paragraphs: [
       "Every tool inside Sypher — Pegasus today, more tomorrow — operates under this same policy. If a specific tool needs to handle a category of data not covered here (say, recordings, or bank links), the tool's own page will describe that category before you give it to us, and the broader principles still apply.",
-      "Merge Up, our Android game, is separate: it shows ads and has its own privacy policy at sypher.in/mergeup-privacy-policy.html.",
+      "Merge Up, our Android game, is separate: it shows ads, uses Google Analytics to see how it is played, and has its own privacy policy at sypher.in/mergeup-privacy-policy.html.",
     ],
   },
   {
