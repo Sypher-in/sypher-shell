@@ -28,14 +28,16 @@ Effective date: 25 December 2026. Updated 30 December 2026.</p>
 <h2>Summary</h2>
 <ul>
   <li>We do not ask for your name, email address, phone number, contacts, photos or precise location.</li>
-  <li>We do not run our own servers for the game. Your progress is saved on your device.</li>
+  <li>We do not run our own servers for the game. Your progress is saved on your device. From version 2.0.13, if
+      you are signed in to Google Play Games, a copy is also kept in your Google Account.</li>
   <li>From version 2.0.12 the game sends usage data through Google Analytics for Firebase: what is opened,
       tapped and played, under a random ID and never with your name. We use it to make the game better and to
       see what its ads earn, not to personalise ads. You can switch it off in Settings &gt; Usage data. In the EEA, the UK and Switzerland it is only
       sent if you agree.</li>
   <li>The game shows ads. They come through Google AdMob and, from version 2.0.7, also from its partner networks
       Unity Ads and Liftoff. These companies collect some device and usage data to show and measure ads.</li>
-  <li>If you sign in to Google Play Games, Google uses your Play Games profile for leaderboards.</li>
+  <li>If you sign in to Google Play Games, Google uses your Play Games profile for leaderboards and, from
+      version 2.0.13, for achievements and your saved progress.</li>
 </ul>
 
 <h2>Information stored on your device</h2>
@@ -44,13 +46,29 @@ daily reward and quest progress, and a short log of in-game events. It is remove
 data or uninstall it. Up to version 2.0.11 none of this is sent to us. From version 2.0.12 the in-game events
 are also sent to us as usage data, as the next section describes.</p>
 
+<h2 id="play-games">Saved progress and achievements (from version 2.0.13)</h2>
+<p>If you are signed in to Google Play Games, the game uses two more of its services:</p>
+<ul>
+  <li><strong>Saved progress:</strong> a copy of your progress is kept in your Google Account, so that it comes
+      back on another phone or after reinstalling. It holds your levels and stars, best score and best tile,
+      gems, boosters, tile themes, daily reward and quest progress, achievements and a random ID for each of your
+      installations (used to add up gems correctly), with a short description and a picture of your best tile. A
+      run in progress, your settings and your purchases are not in it. We do not receive a copy of it.</li>
+  <li><strong>Achievements:</strong> when you reach one, the game tells Google Play Games, which shows it on your
+      Play Games profile according to your profile's visibility settings. We see only totals, such as how many
+      players reached it.</li>
+</ul>
+<p>Without signing in, the game works the same and keeps your progress on your device only. You can delete your
+saved progress and achievements with your Play Games data in the Google Play Games app or your Google Account;
+the copy on your device stays until you clear the game's data or uninstall it.</p>
+
 <h2 id="usage-data">Usage data (from version 2.0.12)</h2>
 <p>We use Google Analytics for Firebase to see where players get stuck, which levels are too hard and what
 makes people stop, so that we can make the game better. Google collects and stores this data for us.</p>
 <ul>
   <li><strong>What the game sends:</strong> the screens and cards you open, the buttons you tap, how runs and
       levels start, go and end (score, highest tile, number of drops), gems and boosters you get and use, tile
-      themes, purchases you start or finish (which product, never payment details), when an ad is shown and what
+      themes, achievements you reach, whether your saved progress was read or written, purchases you start or finish (which product, never payment details), when an ad is shown and what
       came of it, settings you change, your answer to the consent message, and when you leave and return.</li>
   <li><strong>What Google Analytics adds by itself:</strong> a random ID for this installation of the game,
       device model, Android version, language, version of the game, when and how long the game is used, ads
@@ -105,8 +123,10 @@ and <a href="https://support.google.com/analytics/answer/6004245">Safeguarding y
   </tr>
   <tr>
     <td>Google Play Games Services</td>
-    <td>Your Play Games player ID and profile name, and the scores the game submits.</td>
-    <td>To sign you in and show leaderboards. Only used if you sign in to Play Games.</td>
+    <td>Your Play Games player ID and profile name, the scores the game submits and, from version 2.0.13, the
+        achievements you reach and your saved progress. Google's software also collects diagnostic data.</td>
+    <td>To sign you in, show leaderboards and achievements, and bring your progress back. Only used if you sign
+        in to Play Games.</td>
   </tr>
   <tr>
     <td>Google Play (purchases)</td>
