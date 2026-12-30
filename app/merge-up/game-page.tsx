@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { SiteHeader } from "../_components/site-header";
 import { SiteFooter } from "../_components/site-footer";
 import { BrowserPlayer, PlayHereButton } from "./browser-player";
@@ -67,6 +68,10 @@ const questions = [
     a: "In 2048 you slide the whole board. Here you choose a column and drop one tile at a time, so where you place each number matters.",
   },
   {
+    q: "What is the cat doing?",
+    a: "That is Mochi. It watches you play, and in endless mode it sometimes takes a turn and spoils your plan by dropping your tile where it hurts or swapping two tiles. It never ends your run.",
+  },
+  {
     q: "Is there a timer?",
     a: "No. Take as long as you like over every drop.",
   },
@@ -95,7 +100,7 @@ export function GamePage({ challenge }: { challenge?: Challenge }) {
     image: "https://sypher.in/icons/merge-up.png",
     screenshot: ["play", ...shots.map((s) => s.file)].map((f) => `https://sypher.in/merge-up/${f}.webp`),
     genre: "Puzzle",
-    gamePlatform: "Android",
+    gamePlatform: ["Android", "Web browser"],
     operatingSystem: "Android",
     applicationCategory: "GameApplication",
     installUrl: PLAY_LISTING,
@@ -189,6 +194,30 @@ export function GamePage({ challenge }: { challenge?: Challenge }) {
                 </figcaption>
               </figure>
             ))}
+          </div>
+        </section>
+
+        <section className="border-t border-hairline">
+          <div className="section-wrap grid items-center gap-10 py-14 sm:grid-cols-[220px_1fr] md:gap-16 md:py-20">
+            <Image
+              src="/merge-up/mochi.webp"
+              alt="Mochi, the game's cream-coloured cat, grinning."
+              width={220}
+              height={286}
+              className="mx-auto h-auto w-[170px] sm:w-[220px]"
+            />
+            <div>
+              <h2 className="t-display text-[clamp(28px,3.4vw,40px)]">Mind the cat</h2>
+              <p className="mt-4 max-w-[560px] text-[16px] leading-relaxed text-ink-muted">
+                Mochi sits on your board and watches every drop. Now and then it takes a turn of its own,
+                and it is not trying to help. Tap it, rub it, flick it off the board: it comes back.
+              </p>
+              <p className="mt-5 text-[15px]">
+                <Link href="/merge-up/tips" className="underline decoration-hairline underline-offset-4 transition-colors hover:decoration-ink">
+                  Tips for merging past 2048
+                </Link>
+              </p>
+            </div>
           </div>
         </section>
 
